@@ -1,0 +1,25 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 120
+AlignOperands: DontAlign
+AlignTrailingComments: Leave
+BreakBeforeBinaryOperators: NonAssignment
+BreakBinaryOperations: RespectPrecedence
+BreakAfterOpenBracketFunction: true
+BreakFunctionDeclarationParameters: true
+BreakFunctionDefinitionParameters: true
+BinPackParameters: OnePerLine
+AllowAllParametersOfDeclarationOnNextLine: false
+BreakBeforeBraces: Allman
+InsertBraces: true
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+PointerAlignment: Left
+IndentCaseLabels: true
+IndentExternBlock: NoIndent
+IndentPPDirectives: AfterHash
+SortIncludes: Never
+# Treat ISPC iteration constructs as loops when formatting in C++ mode.
+ForEachMacros: [foreach, foreach_active, foreach_unique, foreach_tiled]
